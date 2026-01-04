@@ -20,7 +20,9 @@ public class ProductController {
     @PostMapping("/addProduct")
     public ResponseEntity<Product> createProduct(@RequestBody Product product){
         Product productResp = productService.createProduct(product);
+        System.out.println("Hiiii");
         return new ResponseEntity<Product>(productResp, HttpStatus.CREATED);
+
     }
 
     @GetMapping("/product/{id}")
