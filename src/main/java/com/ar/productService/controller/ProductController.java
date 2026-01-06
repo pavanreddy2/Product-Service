@@ -22,7 +22,10 @@ public class ProductController {
         Product productResp = productService.createProduct(product);
         return new ResponseEntity<Product>(productResp, HttpStatus.CREATED);
     }
-
+    
+    /*
+     * This will get product data based on the ID.
+     */
     @GetMapping("/product/{id}")
     public ResponseEntity<Product> getProductById(@PathVariable ("id") Long id){
       Product productResp = productService.getProductById(id);
